@@ -2,7 +2,7 @@
 name = "obsidian-discord"
 version = "1.2.7"
 description = "Obsidian theme for Discord - maintenance tooling for the CSS class hashes"
-requires-python = ">=3.14"
+requires-python = ">=3.15"
 dependencies = []
 
 # The repository ships a CSS theme, not a Python package. scripts/ holds maintenance
